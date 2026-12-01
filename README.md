@@ -1,14 +1,4 @@
-<div align="center">
 
-# Hi, I'm Shamnath M 👋
-
-### Full-Stack Developer • API Security Builder • Problem Solver
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-shamnath--portfolio.vercel.app-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://shamnath-portfolio.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Shamnath27-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shamnath27)
-[![Email](https://img.shields.io/badge/Email-shamnath243%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shamnath243@gmail.com)
-
-</div>
 
 ---
 
@@ -21,17 +11,18 @@ I'm **Shamnath**, a developer who enjoys building practical full-stack web appli
 - 🚀 **Live Work:** Deployed projects on Vercel including **[CampusHub](https://campushub-platform.vercel.app/)** and my **[Developer Portfolio](https://shamnath-portfolio.vercel.app/)**
 - 📫 **Get in touch:** [shamnath243@gmail.com](mailto:shamnath243@gmail.com)
 
+- <div align="center">
+
+
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-shamnath--portfolio.vercel.app-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://shamnath-portfolio.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Shamnath27-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shamnath27)
+[![Email](https://img.shields.io/badge/Email-shamnath243%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shamnath243@gmail.com)
+
+</div>
+
 ---
 
-## 🚀 Featured Projects
-
-| Project | What It Does | Tech Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **🛡️ API Security Scanner** | Automated REST API vulnerability assessment platform testing all 10 OWASP API Security (2023) categories with a real-time dashboard & ReportLab PDF reports. | `Python` `Flask` `SQLAlchemy` `SQLite` `ReportLab` | [Repository](https://github.com/Shamnath27/api-security-scanner) |
-| **🎓 CampusHub Platform** | Campus web platform designed to streamline student workflows and campus resources. | `JavaScript` `Vercel` | [Repository](https://github.com/Shamnath27/Campus_Hub) • [Live Demo](https://campushub-platform.vercel.app/) |
-| **📈 Trading System** | Trading system application exploring automated workflows and market logic. | `JavaScript` | [Repository](https://github.com/Shamnath27/trading-System) |
-| **📋 Management Portal** | Web-based portal for managing records and administrative workflows. | `JavaScript` | [Repository](https://github.com/Shamnath27/Management-portal) |
-| **🌐 Personal Portfolio** | My personal developer portfolio website. | `HTML` `CSS` `Vercel` | [Repository](https://github.com/Shamnath27/portfolio) • [Live Site](https://shamnath-portfolio.vercel.app/) |
 
 ---
 
